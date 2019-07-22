@@ -12,7 +12,7 @@ address=/.your.host/192.168.10.1
 listen-address=127.0.0.1
 ```
 
-## Edit /etc/resolv.conf
+## Edit `/etc/resolv.conf`
 - Add nameserver 127.0.0.1
 - 192.168.0.2 is AWS reserved DNS IP Address
 
