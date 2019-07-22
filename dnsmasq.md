@@ -1,5 +1,3 @@
-# dnsmasq for `path_based_cell_url_enabled=false`
-
 ## Install dnsmasq
 
 ```
