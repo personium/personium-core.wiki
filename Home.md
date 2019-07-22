@@ -1,2 +1,3 @@
 - [Incompatible List](incompatible-list)
 - [Release Notes (Before-1.4.2)](release-notes-before)
+- [dnsmasq for `path_based_cell_url_enabled=false`](dnsmasq)
