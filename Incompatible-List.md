@@ -1,5 +1,10 @@
 Note that this list is incomplete.
 
+### [v1.7.18](https://github.com/personium/personium-core/releases/tag/v1.7.18)
+
+* local url format change
+    * before: `personium-localunit:/{cellname}`
+    * after: `personium-localunit:{cellname}`
 
 ### [v1.7.12](https://github.com/personium/personium-core/releases/tag/v1.7.12_es6.6.1)
 
