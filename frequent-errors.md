@@ -13,4 +13,4 @@ Token dsig error.
 io.personium.core.unitUser.issuers=personium-localunit:/UnitUserCell/ personium-localunit:/unitadmin/
 ```
 
-=>
+=> Cause: CommonName in the Unit certificate is wrong.
