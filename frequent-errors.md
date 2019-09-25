@@ -4,7 +4,7 @@
 {"code":"PR404-DV-0003","message":{"lang":"en","value":"Cell not found."}}
 ```
 
-=> 
+=> Cause: The cell is not found or CommonName in the web server certificate is wrong.
 
 ### Token dsig error.
 
