@@ -3,4 +3,4 @@
 - [Release Notes (Before-1.4.2)](release-notes-before)
 - [dnsmasq for `path_based_cell_url_enabled=false`](dnsmasq)
 - [Frequent errors](frequent-errors)
-- [To modify FQDN]
+- [To modify FQDN](to-modify-fqdn)
