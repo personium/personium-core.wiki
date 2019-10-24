@@ -10,10 +10,10 @@ echo ${MINOR_VERSION}
 
 # update version in pom.xml
 sed -i \
- "s|^    <version>\([0-9]\+\.[0-9]\+\)\.[0-9]\+</version>|    <version>\1.${MINOR_VERSION}</version>|" \
+ "s|^    <version>\([0-9]\+\.[0-9]\+\)\.[0-9]\+</version>|    <version>\1.${MINOR_VERSION}-SNAPSHOT</version>|" \
  pom.xml
 
-# update version in config.properties
+# update version in personium-unit-config-default.properties
 sed -i \
   "s|^\(io\.personium\.core\.version=[0-9]\+\.[0-9]\+\.\)[0-9]\+|\1${MINOR_VERSION}</version>|" \
   src/main/resources/personium-unit-config-default.properties
@@ -24,7 +24,7 @@ Result:
 
 ```diff
 diff --git a/pom.xml b/pom.xml
-index ee6d04e..eba01a3 100644
+index ee6d04e..296b471 100644
 --- a/pom.xml
 +++ b/pom.xml
 @@ -3,7 +3,7 @@
@@ -32,7 +32,7 @@ index ee6d04e..eba01a3 100644
      <artifactId>personium-core</artifactId>
      <packaging>war</packaging>
 -    <version>1.7.19</version>
-+    <version>1.7.20</version>
++    <version>1.7.20-SNAPSHOT</version>
      <name>personium-core Maven Webapp</name>
      <url>http://maven.apache.org</url>
      <licenses>
@@ -49,4 +49,5 @@ index 1396b90..be88f5d 100644
  
  # thread pool num.
  io.personium.core.thread.pool.num.io.cell=10
+
 ```
