@@ -1,0 +1,52 @@
+```bash
+#!/bin/bash -xe
+
+MINOR_VERSION=$(
+  sed -n 's|^    <version>[0-9]\+\.[0-9]\+\.\([0-9]\+\)</version>|\1|p' pom.xml
+)
+echo ${MINOR_VERSION}
+MINOR_VERSION=$((++MINOR_VERSION))
+echo ${MINOR_VERSION}
+
+# update version in pom.xml
+sed -i \
+ "s|^    <version>\([0-9]\+\.[0-9]\+\)\.[0-9]\+</version>|    <version>\1.${MINOR_VERSION}</version>|" \
+ pom.xml
+
+# update version in config.properties
+sed -i \
+  "s|^\(io\.personium\.core\.version=[0-9]\+\.[0-9]\+\.\)[0-9]\+|\1${MINOR_VERSION}</version>|" \
+  src/main/resources/personium-unit-config-default.properties
+
+```
+
+Result:
+
+```diff
+diff --git a/pom.xml b/pom.xml
+index ee6d04e..eba01a3 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -3,7 +3,7 @@
+     <groupId>io.personium</groupId>
+     <artifactId>personium-core</artifactId>
+     <packaging>war</packaging>
+-    <version>1.7.19</version>
++    <version>1.7.20</version>
+     <name>personium-core Maven Webapp</name>
+     <url>http://maven.apache.org</url>
+     <licenses>
+diff --git a/src/main/resources/personium-unit-config-default.properties b/src/main/resources/personium-unit-config-default.properties
+index 1396b90..be88f5d 100644
+--- a/src/main/resources/personium-unit-config-default.properties
++++ b/src/main/resources/personium-unit-config-default.properties
+@@ -25,7 +25,7 @@
+ #################################################
+ 
+ # core version
+-io.personium.core.version=1.7.19
++io.personium.core.version=1.7.20</version>
+ 
+ # thread pool num.
+ io.personium.core.thread.pool.num.io.cell=10
+```
