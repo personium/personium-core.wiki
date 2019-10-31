@@ -1,3 +1,5 @@
+### Update for develop
+
 ```bash
 #!/bin/bash -xe
 
@@ -50,4 +52,11 @@ index 1396b90..9ea789c 100644
  # thread pool num.
  io.personium.core.thread.pool.num.io.cell=10
 
+```
+
+### Update for master
+
+```bash
+#!/bin/bash -xe
+sed -i 's|\-SNAPSHOT||' pom.xml
 ```
