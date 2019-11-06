@@ -6,3 +6,4 @@
 - [To modify FQDN](to-modify-fqdn)
 - [Update version script](update-version-script)
 - [Replace war script](replace-war-script)
+- [Release script](release-script)
