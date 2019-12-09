@@ -1,10 +1,15 @@
+### Constructing errors of using Ansible
+
+* Memory is not Enough to run Elastic Search
+
 ### Cell not found.
 
 ```json
 {"code":"PR404-DV-0003","message":{"lang":"en","value":"Cell not found."}}
 ```
-
-=> Cause: The cell is not found or CommonName in the web server certificate is wrong.
+The cause is one of these:
+* The cell is not found.
+* CommonName in the web server certificate is wrong.
 
 ### Token dsig error.
 
