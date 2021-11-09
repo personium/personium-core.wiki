@@ -45,3 +45,8 @@ Edit opened file referring to below example.
 |`io.personium.plugin.oidc.<SID>.accountNameKey`|`email`|
 |`io.personium.plugin.oidc.<SID>.grantType`|`urn:x-personium:oidc:google`|
 
+### Start Tomcat
+
+```bash
+systemctl start tomcat
+```
