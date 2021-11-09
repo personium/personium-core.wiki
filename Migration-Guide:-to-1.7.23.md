@@ -5,6 +5,10 @@ There are some configurations not compatible between after 1.7.23 and before ver
 
 In this guide, the places of war file and properties file are written assuming that you configured Personium using ansible script.
 
+### Log into AP server
+
+From bastion, connect to AP server.
+
 ### Replacing war file
 
 ```bash
